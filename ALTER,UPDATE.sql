@@ -1,0 +1,17 @@
+create database world;
+use world;
+create table Hilitemall(name varchar(30)not null,age int,shop_name varchar (60),gender char(1),email varchar(100),contact_no bigint);
+desc Hilitemall;
+select * from hilite;
+insert into	Hilite values("ravi",25,"mousy","m","ravi@gmail.com",52147896541),("albin",34,"puma","m","albin@gmail.com",1547896390);
+desc Hilite;
+show tables;
+alter table hilite add column dates date;
+update hilite set dates ="2025-02-12"where name="albin";
+set sql_safe_updates=0;
+update hilite set dates="2025-02-12";
+alter table hilite drop column date;
+alter table hilite modify column name varchar(50);
+alter table hilite modify column age int;
+delete from hilite where name="ravi"; 
+alter table hilite rename to Hilite_mall;
